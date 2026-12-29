@@ -56,8 +56,6 @@
 
 📧 **Email:** [chandrayan2k23@gmail.com](mailto:chandrayan2k23@gmail.com)
 
-🐙 **GitHub:** [@mrsatyampatel](https://github.com/mrsatyampatel)
-
 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/satyam-patel-221a69370)
 
 
