@@ -42,15 +42,17 @@
 - **ProcureBharat** – AI-powered Indian Standard recommendation system.
 - **MandiDarpan** – Smart agricultural mandi price discovery platform.
 
-## 📊 GitHub Statistics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrsatyampatel&show_icons=true&theme=tokyonight)
+## 📊 GitHub Statistics
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mrsatyampatel&layout=compact&theme=tokyonight)
+<img src="https://github-readme-stats.vercel.app/api?username=mrsatyampatel&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrsatyampatel&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 
 </div>
+
 
 ## 🤝 Connect With Me
 
