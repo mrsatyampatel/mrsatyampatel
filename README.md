@@ -49,7 +49,7 @@
 <h2 align="center">📈 My GitHub Contributions</h2>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/0e9b43/YOUR_GITHUB_USERNAME"
+  <img src="https://ghchart.rshah.org/0e9b43/mrsatyampatel"
        alt="GitHub Contribution Graph"
        width="100%" />
 </p>
