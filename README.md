@@ -46,25 +46,13 @@
 <div align="center">
 
 
-## 📊 GitHub Statistics
+<h2 align="center">📈 My GitHub Contributions</h2>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=mrsatyampatel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mrsatyampatel&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://ghchart.rshah.org/0e9b43/YOUR_GITHUB_USERNAME"
+       alt="GitHub Contribution Graph"
+       width="100%" />
 </p>
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mrsatyampatel&theme=tokyonight&hide_border=true" />
-</p>
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mrsatyampatel&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
 
 
 ## 🤝 Connect With Me
