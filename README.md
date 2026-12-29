@@ -46,17 +46,17 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrsatyampate&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrsatyampatel&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mrsatyampate&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mrsatyampatel&layout=compact&theme=tokyonight)
 
 </div>
 
 ## 🤝 Connect With Me
 
-📧 **Email:** [your-email@gmail.com](mailto:your-email@gmail.com)
+📧 **Email:** [your-email@gmail.com](mailto:chandrayan2k23@gmail.com)
 
-🐙 **GitHub:** [@mrsatyampate](https://github.com/mrsatyampatel)
+🐙 **GitHub:** [@mrsatyampatel](https://github.com/mrsatyampatel)
 
 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/satyam-patel-221a69370)
 
