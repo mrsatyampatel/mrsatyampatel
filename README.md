@@ -50,25 +50,31 @@
 
 <h2 align="center">📈 My GitHub Contributions</h2>
 
-<div align="center">
-
-[![GitHub Contributions](https://github.pumbas.net/api/contributions/mrsatyampatel?bgColour=161B22#gh-dark-mode-only)](https://github.com/mrsatyampatel)
-
-[![GitHub Contributions](https://github.pumbas.net/api/contributions/mrsatyampatel?colour=002AFF&bgColour=F6F8FA#gh-light-mode-only)](https://github.com/mrsatyampatel)
-
-</div>
+<p align="center">
+  <img
+    src="./assets/contributions.svg"
+    alt="My GitHub Contribution Calendar"
+    width="100%"
+  />
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
+<div align="left">
+
 <a href="mailto:chandrayan2k23@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" />
+  <img src="https://skillicons.dev/icons?i=gmail"
+       height="40" alt="Email" />
 </a>
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/satyam-patel-221a69370">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" />
+  <img src="https://skillicons.dev/icons?i=linkedin"
+       height="40" alt="LinkedIn" />
 </a>
+
+</div>
 
 ---
 
