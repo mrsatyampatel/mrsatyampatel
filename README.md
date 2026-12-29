@@ -48,18 +48,6 @@
 
 ---
 
-<h2 align="center">📈 My GitHub Contributions</h2>
-
-<p align="center">
-  <img
-    src="./assets/contributions.svg"
-    alt="My GitHub Contribution Calendar"
-    width="100%"
-  />
-</p>
-
----
-
 ## 🤝 Connect With Me
 
 <div align="left">
