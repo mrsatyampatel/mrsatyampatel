@@ -54,7 +54,7 @@
 
 ## 🤝 Connect With Me
 
-📧 **Email:** [your-email@gmail.com](mailto:chandrayan2k23@gmail.com)
+📧 **Email:** [chandrayan2k23@gmail.com](mailto:chandrayan2k23@gmail.com)
 
 🐙 **GitHub:** [@mrsatyampatel](https://github.com/mrsatyampatel)
 
