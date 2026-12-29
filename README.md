@@ -45,13 +45,26 @@
 
 <div align="center">
 
+
 ## 📊 GitHub Statistics
 
-<img src="https://github-readme-stats.vercel.app/api?username=mrsatyampatel&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=mrsatyampatel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mrsatyampatel&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrsatyampatel&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+## 🔥 GitHub Streak
 
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mrsatyampatel&theme=tokyonight&hide_border=true" />
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mrsatyampatel&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
 
 
 ## 🤝 Connect With Me
