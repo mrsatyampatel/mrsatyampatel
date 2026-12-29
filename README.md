@@ -71,6 +71,18 @@
        alt="LinkedIn" />
 </a>
 
+## 📊 GitHub Statistics
+
+<h2 align="center">📈 My GitHub Contributions</h2>
+
+<p align="center">
+  <img
+    src="https://ghchart.xqsit94.in/dark:default/mrsatyampatel"
+    alt="GitHub Contribution Graph"
+    width="100%"
+  />
+</p>
+
 
 
 ---
