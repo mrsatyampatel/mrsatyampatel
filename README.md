@@ -56,9 +56,23 @@
 
 ## 🤝 Connect With Me
 
-📧 **Email:** [chandrayan2k23@gmail.com](mailto:chandrayan2k23@gmail.com)
 
-💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/satyam-patel-221a69370)
+<a href="mailto:chandrayan2k23@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail"
+       height="40"
+       alt="Email" />
+</a>
+
+
+
+<h3>Connect with me:</h3>
+
+<a href="https://www.linkedin.com/in/satyam-patel-221a69370" target="_blank">
+  <img src="https://skillicons.dev/icons?i=linkedin"
+       height="40"
+       alt="LinkedIn" />
+</a>
+
 
 
 ---
