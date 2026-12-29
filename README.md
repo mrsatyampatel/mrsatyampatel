@@ -64,9 +64,6 @@
 </a>
 
 
-
-<h3>Connect with me:</h3>
-
 <a href="https://www.linkedin.com/in/satyam-patel-221a69370" target="_blank">
   <img src="https://skillicons.dev/icons?i=linkedin"
        height="40"
