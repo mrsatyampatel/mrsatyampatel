@@ -43,15 +43,17 @@
 - **MandiDarpan** – Smart agricultural mandi price discovery platform.
 
 
+
 <h2 align="center">📈 My GitHub Contributions</h2>
 
 <p align="center">
   <img
-    src="https://ghchart.xqsit94.in/dark:default/mrsatyampatel"
-    alt="GitHub Contribution Graph"
+    src="https://ssr-contributions-svg.vercel.app/_/mrsatyampatel?chart=calendar&format=svg&theme=dark&dark=true"
+    alt="GitHub Contribution Calendar"
     width="100%"
   />
 </p>
+
 
 
 
